@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that loads and serves multiple OpenAPI specifications to enable LLM-powered IDE integrations. This server acts as a bridge between your OpenAPI specifications and LLM-powered development tools like Cursor and other code editors.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/reapi-com-mcp-openapi).
+
 ## Features
 
 - Loads multiple OpenAPI specifications from a directory
